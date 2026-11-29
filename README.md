@@ -134,6 +134,7 @@ Why do we need another "awesome-jax" list? Existing ones are inactive, and this 
 - [diffraxtra](https://github.com/GalacticDynamics/diffraxtra) - Extras for Diffrax: OOP and vectorization. <img src="https://img.shields.io/github/stars/GalacticDynamics/diffraxtra?style=social" align="center">
 - [neojax](https://github.com/paulgekeler/neojax) - Neural Operators in JAX. <img src="https://img.shields.io/github/stars/paulgekeler/neojax?style=social" align="center">
 - [SPOMSO](https://github.com/peterropac/Aegolius) - Signed Distance Function (SDF) based Python package for procedural construction of geometry. <img src="https://img.shields.io/github/stars/peterropac/Aegolius?style=social" align="center">
+- [Dense-Armor](https://github.com/tatopenn-cell/Dense-Armor) - Low-Level Learning toolkit. Online learning on robot, vision and AI streams in JAX, with streaming statistics, drift and anomaly detection. <img src="https://img.shields.io/github/stars/tatopenn-cell/Dense-Armor?style=social" align="center">
 
 
 ### Inactive Libraries
