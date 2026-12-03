@@ -69,7 +69,7 @@ Why do we need another "awesome-jax" list? Existing ones are inactive, and this 
     - [bayex](https://github.com/alonfnt/bayex) - Minimal Implementation of Bayesian Optimization in JAX. <img src="https://img.shields.io/github/stars/alonfnt/bayex?style=social" align="center">
     - [efax](https://github.com/NeilGirdhar/efax) - Exponential families for JAX. <img src="https://img.shields.io/github/stars/NeilGirdhar/efax?style=social" align="center">
     - [jaxns](https://github.com/Joshuaalbert/jaxns) - Probabilistic Programming and Nested sampling in JAX. <img src="https://img.shields.io/github/stars/Joshuaalbert/jaxns?style=social" align="center">
-
+    - [causal-automata](https://github.com/kazuyamagiwa/causal-automata) - GPU-accelerated causal discovery using synchronous cellular automata in JAX/XLA.
 
 - [GPJax](https://github.com/thomaspinder/GPJax) - Gaussian processes in JAX. <img src="https://img.shields.io/github/stars/thomaspinder/GPJax?style=social" align="center">
 - [tinygp](https://github.com/dfm/tinygp) - The tiniest of Gaussian Process libraries. <img src="https://img.shields.io/github/stars/dfm/tinygp?style=social" align="center">
